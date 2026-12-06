@@ -1,8 +1,8 @@
 { 
-  "version": "8.5.1",
+  "version": "8.5.3",
   "licence": ["isWL", "isCOM"],
   "users": [],
-  "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-5-1/content-wizard-v8-5-1.zip",
+  "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-5-3/content-wizard-v8-5-3.zip",
   "updates": [
     "1. ID созданных кампаний теперь отображаются в сайдпанели под кнопкой Create Campaign. Для копирования достаточно кликнуть по ID.",
     "2. Чекбокс Brackets так же добавлен в основной интерфейс поп-апа. Изменена логика работы: при включённом чекбоксе весь вводимый или вставляемый текст автоматически оборачивается в квадратные скобки. По умолчанию всегда включён.",
