@@ -1,6 +1,6 @@
 { 
   "version": "8.5.3",
-  "licence": ["isWL", "isCOM"],
+  "licence": ["isWL", "isCOM", "isZAZ"],
   "users": [],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-5-3/content-wizard-v8-5-3.zip",
   "updates": [
