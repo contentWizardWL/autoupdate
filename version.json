@@ -4,8 +4,8 @@
   "users": [],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2/content-wizard-v8-6-2.zip",
   "updates": [
-    "1. AI access",
-    "2. UI update + bugs fixed"
+    "- AI access",
+    "- UX updated + bugs fixed"
   ],
   "reserve_v": "",
   "reserve_d": "",
