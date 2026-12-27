@@ -1,13 +1,16 @@
 { 
   "version": "8.6.2",
   "licence": ["isWL", "isCOM", "isZAZ"],
-  "users": [],
+  "users": ["o.bloshenkov@redcore.gourp", "z.hiadvila@redcore.group"],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2/content-wizard-v8-6-2.zip",
   "updates": [
     "- AI access",
     "- UX updated + bugs fixed"
   ],
-  "reserve_v": "",
-  "reserve_d": "",
-  "reserve_u": []
+  "reserve_v": "8.6.2SE",
+  "reserve_d": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2SE/content-wizard-v8-6-2SE.zip",
+  "reserve_u": [
+    "- providers logo",
+    "- ai advent"
+  ]
 }
