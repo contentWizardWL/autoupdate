@@ -1,7 +1,7 @@
 { 
   "version": "8.6.2",
   "licence": ["isWL", "isCOM", "isZAZ"],
-  "users": ["o.bloshenkov@redcore.gourp", "z.hiadvila@redcore.group"],
+  "users": ["o.bloshenkov@redcore.group", "z.hiadvila@redcore.group"],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2/content-wizard-v8-6-2.zip",
   "updates": [
     "- AI access",
