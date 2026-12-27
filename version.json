@@ -11,6 +11,7 @@
   "reserve_d": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2SE/content-wizard-v8-6-2SE.zip",
   "reserve_u": [
     "- providers logo",
-    "- ai advent"
+    "- ai advent",
+    "- sidepanel synchronization"
   ]
 }
