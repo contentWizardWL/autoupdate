@@ -2,14 +2,14 @@
   "version": "8.6.2",
   "min_version": "8.6.1",
   "licence": ["isWL", "isCOM", "isZAZ"],
-  "users": ["z.hiadvila@redcore.group"],
+  "users": ["o.bloshenkov@gmail.com", "z.hiadvila@redcore.group"],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2/content-wizard-v8-6-2.zip",
   "updates": [
     "- AI access",
     "- UX updated + bugs fixed"
   ],
   "reserve_v": "8.6.4",
-  "reserve_min": "8.6.1",
+  "reserve_min": "",
   "reserve_d": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-4/content-wizard-v8-6-4.zip",
   "reserve_u": [
     "- providers logo",
