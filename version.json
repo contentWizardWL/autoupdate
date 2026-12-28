@@ -9,7 +9,7 @@
     "- UX updated + bugs fixed"
   ],
   "reserve_v": "8.6.4",
-  "reserve_min": "",
+  "reserve_min": "8.6.1",
   "reserve_d": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-4/content-wizard-v8-6-4.zip",
   "reserve_u": [
     "- providers logo",
