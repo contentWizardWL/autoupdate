@@ -5,10 +5,11 @@
   "users": [],
   "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-5/content-wizard-v8-6-5.zip",
   "updates": [
-    "- providers logo in sliders",
-    "- ai in advent",
-    "- sidepanel synchronization",
-    "- Gallery now works in quiz and quest modules"
+    "- providers logo in sliders.",
+    "- ai in advent.",
+    "- sidepanel synchronization.",
+    "- Gallery now works in quiz and quest modules.",
+    "- Some UX/UI changes."
   ],
   "reserve_v": "8.6.4",
   "reserve_min": "8.6.1",
