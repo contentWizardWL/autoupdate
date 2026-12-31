@@ -1,12 +1,14 @@
 { 
-  "version": "8.6.2",
-  "min_version": "8.6.1",
+  "version": "8.6.5",
+  "min_version": "8.6.2",
   "licence": ["isWL", "isCOM", "isZAZ"],
-  "users": ["o.bloshenkov@redcore.group", "z.hiadvila@redcore.group"],
-  "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-2/content-wizard-v8-6-2.zip",
+  "users": [],
+  "download": "https://github.com/contentWizardWL/autoupdate/releases/download/v8-6-5/content-wizard-v8-6-5.zip",
   "updates": [
-    "- AI access",
-    "- UX updated + bugs fixed"
+    "- providers logo in sliders",
+    "- ai in advent",
+    "- sidepanel synchronization",
+    "- Gallery now works in quiz and quest modules"
   ],
   "reserve_v": "8.6.4",
   "reserve_min": "8.6.1",
